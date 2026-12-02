@@ -41,8 +41,8 @@ jobs:
           {
             "project_info": { "project_number": "1234567890", "project_id": "dummy-project" },
             "client": [ 
-              { "client_info": { "mobilesdk_app_id": "1:1234567890:android:abcdef123456", "android_client_info": { "package_name": "com.darkxvenom.airbeats" } }, "api_key": [ { "current_key": "dummy-key" } ] },
-              { "client_info": { "mobilesdk_app_id": "1:1234567890:android:abcdef123456", "android_client_info": { "package_name": "com.darkxvenom.airbeats.debug" } }, "api_key": [ { "current_key": "dummy-key" } ] }
+              { "client_info": { "mobilesdk_app_id": "1:1234567890:android:abcdef123456", "android_client_info": { "package_name": "com.aurora.music" } }, "api_key": [ { "current_key": "dummy-key" } ] },
+              { "client_info": { "mobilesdk_app_id": "1:1234567890:android:abcdef123456", "android_client_info": { "package_name": "com.aurora.music.debug" } }, "api_key": [ { "current_key": "dummy-key" } ] }
             ],
             "configuration_version": "1"
           }
