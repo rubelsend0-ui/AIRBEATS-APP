@@ -94,7 +94,7 @@
 -dontwarn org.json.**
 
 # Keep models loaded from remote Firebase endpoints
--keep class com.darkxvenom.airbeats.models.** { *; }
+-keep class com.aurora.music.models.** { *; }
 
 # Keep native Shazam JNI bindings
 -keep class com.alexmercerind.audire.native.** { *; }

@@ -28,7 +28,7 @@ if (!googleServicesFile.exists()) {
               "client_info": {
                 "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
                 "android_client_info": {
-                  "package_name": "com.darkxvenom.airbeats"
+                  "package_name": "com.aurora.music"
                 }
               },
               "oauth_client": [],
@@ -43,7 +43,7 @@ if (!googleServicesFile.exists()) {
               "client_info": {
                 "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
                 "android_client_info": {
-                  "package_name": "com.darkxvenom.airbeats.debug"
+                  "package_name": "com.aurora.music.debug"
                 }
               },
               "oauth_client": [],
@@ -85,12 +85,12 @@ fun String.asBuildConfigString(): String =
     "\"${replace("\\", "\\\\").replace("\"", "\\\"")}\""
 
 android {
-    namespace = "com.darkxvenom.airbeats"
+    namespace = "com.aurora.music"
     //noinspection GradleDependency
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.darkxvenom.airbeats"
+        applicationId = "com.aurora.music"
         minSdk = 24
         targetSdk = 35
         versionCode = 247
